@@ -10,6 +10,9 @@ A Chrome extension that records and replays front-end QA actions.
 - Replays a script on demand, highlighting each step; edit values, selectors and waits without re-recording.
 <!-- site-summary:end -->
 
+<!-- site-screenshot: docs/screenshot.webp -->
+![Recording a QA script with Action Mimic](docs/screenshot.webp)
+
 A QA testing Chrome extension that records the actions you take on a web page, saves them as a script scoped to a site, and replays them on demand. It's useful for states that are tedious to reach and easy to fat-finger, such as a long form inside an iframe on a page that's only reachable after logging in with the right permissions.
 
 ## Install (unpacked)
